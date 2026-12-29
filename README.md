@@ -10,14 +10,6 @@ No trabalho, lido com estoque, catálogo e integração com marketplaces. Tenho 
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
-      <a href="https://github.com/ManuelaMariano/clt-simulator"><img src="assets/clt-simulator.png" width="100%" alt="CLT Simulator com o escritório em pixel art e as vagas no celular"></a>
-      <h3><a href="https://github.com/ManuelaMariano/clt-simulator">CLT Simulator</a></h3>
-      <p>Jogo em pixel art sobre trabalho, boletos e vida adulta no Brasil, com 154 eventos, entrevistas de emprego e três modos. Desenvolvido com auxílio de IA (Claude).</p>
-      <p><code>JavaScript</code> <code>Canvas</code> <code>Web Audio</code></p>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ManuelaMariano/biblioteca-virtual"><img src="assets/biblioteca.png" alt="Lista de livros da Biblioteca Virtual"></a>
       <h3><a href="https://github.com/ManuelaMariano/biblioteca-virtual">Biblioteca Virtual</a></h3>
@@ -43,6 +35,14 @@ No trabalho, lido com estoque, catálogo e integração com marketplaces. Tenho 
       <h3><a href="https://github.com/ManuelaMariano/portfolio_atualizado">Portfólio</a></h3>
       <p>Meu site pessoal, com certificações, projetos e contato, sem framework.</p>
       <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ManuelaMariano/clt-simulator"><img src="assets/clt-simulator.png" alt="CLT Simulator com o escritório em pixel art e as vagas no celular"></a>
+      <h3><a href="https://github.com/ManuelaMariano/clt-simulator">CLT Simulator</a></h3>
+      <p>Jogo em pixel art sobre trabalho, boletos e vida adulta no Brasil, com 154 eventos, entrevistas de emprego e três modos. Desenvolvido com auxílio de IA (Claude).</p>
+      <p><code>JavaScript</code> <code>Canvas</code> <code>Web Audio</code></p>
     </td>
   </tr>
 </table>
